@@ -4,15 +4,15 @@ Small browser games about attention, gossip and trust. Each game is a single HTM
 
 ## Play
 
-Download or clone the repo, then open any of the `.html` files in a browser.
+Play in your browser with the links below, or download the repo and open any of the `.html` files.
 
-| Game | File | What you do |
+| Game | Link | What you do |
 |---|---|---|
-| **Seen** | `seen.html` | You are the feed. Show Sam calm posts or loud ones, and see what they do to Sam's life. There are several endings. |
-| **Seen (short)** | `seen-short.html` | A shorter version of the same idea, with 13 posts and one room. |
-| **Psst!** | `psst.html` | Gossip behind the boss's back, and stop before he turns around. |
-| **Psst (park)** | `park.html` | Spread a secret through the park without the keeper catching you. Five secrets, each harder than the last. |
-| **Whisper** | `whisper.html` | Pick one of two happy villages and break it apart with rumors within 20 days, without being found out. |
+| **Seen** | [Play](https://vipinsoni38.github.io/FeedSam/seen.html) | You are the feed. Show Sam calm posts or loud ones, and see what they do to Sam's life. There are several endings. |
+| **Seen (short)** | [Play](https://vipinsoni38.github.io/FeedSam/seen-short.html) | A shorter version of the same idea, with 13 posts and one room. |
+| **Psst!** | [Play](https://vipinsoni38.github.io/FeedSam/psst.html) | Gossip behind the boss's back, and stop before he turns around. |
+| **Psst (park)** | [Play](https://vipinsoni38.github.io/FeedSam/park.html) | Spread a secret through the park without the keeper catching you. Five secrets, each harder than the last. |
+| **Whisper** | [Play](https://vipinsoni38.github.io/FeedSam/whisper.html) | Pick one of two happy villages and break it apart with rumors within 20 days, without being found out. |
 
 ## Controls
 
